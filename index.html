@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Philosophy & Critical Thinking — Weeks 3-4 Interactive Notes</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Sans+3:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button class="stb" onclick="document.querySelector('.sidebar').classList.toggle('open')" aria-label="Menu"><i class="fas fa-bars"></i></button>
+
+<nav class="sidebar" aria-label="Navigation">
+<div class="sb-head"><h2><i class="fas fa-feather-pointed" style="margin-right:4px"></i> PhiloNotes</h2><p>Weeks 3-4 Complete Guide</p></div>
+<div class="sb-nav">
+<div class="nav-wk">Week 3 — Indian Philosophy</div>
+<a class="nav-i active" href="#hero" onclick="csb()"><i class="fas fa-home"></i> Overview</a>
+<a class="nav-i" href="#s10" onclick="csb()"><i class="fas fa-om"></i> Six Orthodox Schools</a>
+<a class="nav-i" href="#s10a" onclick="csb()"><i class="fas fa-microscope"></i> Nyaya & Vaisheshika</a>
+<a class="nav-i" href="#s10b" onclick="csb()"><i class="fas fa-yin-yang"></i> Samkhya & Yoga</a>
+<a class="nav-i" href="#s10c" onclick="csb()"><i class="fas fa-fire-flame-curved"></i> Mimamsa & Vedanta</a>
+<a class="nav-i" href="#s11" onclick="csb()"><i class="fas fa-bolt"></i> Heterodox Schools</a>
+<a class="nav-i" href="#s12" onclick="csb()"><i class="fas fa-code-branch"></i> Formal Logic</a>
+<a class="nav-i" href="#s13" onclick="csb()"><i class="fas fa-triangle-exclamation"></i> Logical Fallacies</a>
+<div class="nav-wk">Week 4 — Modern Philosophy</div>
+<a class="nav-i" href="#s14" onclick="csb()"><i class="fas fa-brain"></i> Descartes</a>
+<a class="nav-i" href="#s15" onclick="csb()"><i class="fas fa-infinity"></i> Spinoza & Leibniz</a>
+<a class="nav-i" href="#s16" onclick="csb()"><i class="fas fa-hand"></i> Locke & Berkeley</a>
+<a class="nav-i" href="#s17" onclick="csb()"><i class="fas fa-question-circle"></i> Hume</a>
+<a class="nav-i" href="#s18" onclick="csb()"><i class="fas fa-star"></i> Kant</a>
+<a class="nav-i" href="#s19" onclick="csb()"><i class="fas fa-search"></i> Critical Thinking</a>
+<a class="nav-i" href="#sq" onclick="csb()"><i class="fas fa-brain"></i> Full Quiz</a>
+</div>
+<div class="sb-prog"><div class="pl"><span>Progress</span><span id="pp">0%</span></div><div class="pb"><div class="pf" id="pf"></div></div></div>
+</nav>
+
+<main class="main">
+
+<section class="hero" id="hero">
+<div class="h-badge"><i class="fas fa-sparkles"></i> Weeks 3-4 Continue</div>
+<h1>Indian Philosophy,<br>Logic & Modern Thinkers</h1>
+<p>From the six orthodox Darshanas through formal logic and fallacies, to the great modern debate between Rationalism and Empiricism — Descartes, Spinoza, Leibniz, Locke, Berkeley, Hume, and Kant.</p>
+<div class="h-stats">
+<div><div class="hsn">10</div><div class="hsl">Lectures</div></div>
+<div><div class="hsn">25+</div><div class="hsl">Mnemonics</div></div>
+<div><div class="hsn">35+</div><div class="hsl">Flip Cards</div></div>
+<div><div class="hsn">15</div><div class="hsl">Quiz Qs</div></div>
+</div>
+</section>
+
+<!-- ===== WEEK 3 ===== -->
+
+<!-- LECTURE 10: Six Orthodox Schools -->
+<section class="sec" id="s10">
+<div class="sl"><i class="fas fa-om"></i> Lecture 10 — Week 3</div>
+<h2 class="st">Six Orthodox Schools (Shad Darshana)</h2>
+<p class="sd">"Astika" schools accept the <b>authority of the Vedas</b>. Six schools organized in three pairs, each pair sharing metaphysical ground but differing in emphasis. Together they cover the full spectrum of Indian philosophical inquiry.</p>
+
+<div class="mn">
+<div class="ml">Master Trick — "N V S Y M V" → "Never Very Smart Youth Must Vote"</div>
+<div class="mt">Nyaya · Vaisheshika · Samkhya · Yoga · Mimamsa · Vedanta</div>
+<div class="mx">This mnemonic covers all six in order. They come in <b>three pairs</b>: Nyaya+Vaisheshika (realism/atomism), Samkhya+Yoga (dualism/discipline), Mimamsa+Vedanta (Vedic interpretation/liberation). Each pair shares foundational assumptions.</div>
+</div>
+
+<div class="mn">
+<div class="ml">The Three Pairs Trick — "RAY MV"</div>
+<div class="mt">Realism (Nyaya+Vaisheshika) · Analytics (Samkhya+Yoga) · Vedic (Mimamsa+Vedanta)</div>
+<div class="mx"><b>R</b>ealism pair: believe in external world of atoms. <b>A</b>nalytics pair: analyze reality into categories, add practice. <b>Y</b>es-Vedic pair: both grounded in Vedic exegesis but Mimamsa = ritual, Vedanta = knowledge. "RAY of light illuminates all six!"</div>
+</div>
+
+<div class="vd">
+<div class="vc"><div class="vcc">SHAD DARSHANA</div><p style="font-size:10px;color:var(--muted)">Six Orthodox Schools — click each for key info</p></div>
+<div class="vb">
+<div class="vbr" onclick="toast('Nyaya: School of Logic. Founded by Gautama. Focus: valid reasoning, epistemology (4 pramanas). The science of debate and proof.')"><h5><i class="fas fa-gavel" style="color:var(--accent);margin-right:2px"></i> Nyaya</h5><p>Logic & Epistemology</p></div>
+<div class="vbr" onclick="toast('Vaisheshika: School of Atomism. Founded by Kanada. Focus: categories of reality (7 padarthas), atomic theory. All reality = atoms + souls.')"><h5><i class="fas fa-atom" style="color:var(--accent2);margin-right:2px"></i> Vaisheshika</h5><p>Atomism & Metaphysics</p></div>
+<div class="vbr" onclick="toast('Samkhya: Dualistic. Founded by Kapila. Purusha (consciousness) vs Prakriti (matter). 25 tattvas. Atheistic — no creator God.')"><h5><i class="fas fa-yin-yang" style="color:var(--accent3);margin-right:2px"></i> Samkhya</h5><p>Dualism: Purusha & Prakriti</p></div>
+<div class="vbr" onclick="toast('Yoga: Practical discipline. Attributed to Patanjali. 8 limbs (Ashtanga). Same metaphysics as Samkhya but adds Ishvara (personal God) and practice.')"><h5><i class="fas fa-person-praying" style="color:var(--accent4);margin-right:2px"></i> Yoga</h5><p>Practice & Discipline</p></div>
+<div class="vbr" onclick="toast('Mimamsa: Vedic ritualism. Founded by Jaimini. Dharma = Vedic ritual duty. Focus: correct interpretation of Vedic injunctions. Karma-heavy.')"><h5><i class="fas fa-fire-flame-curved" style="color:var(--accent5);margin-right:2px"></i> Mimamsa</h5><p>Vedic Ritualism</p></div>
+<div class="vbr" onclick="toast('Vedanta: End of the Vedas = Upanishads. Three sub-schools: Advaita (Shankara — non-dual), Vishishtadvaita (Ramanuja — qualified non-dual), Dvaita (Madhva — dual).')"><h5><i class="fas fa-sun" style="color:var(--accent);margin-right:2px"></i> Vedanta</h5><p>Upanishadic Philosophy</p></div>
+</div>
+</div>
+</section>
+
+<!-- Nyaya & Vaisheshika -->
+<section class="sec" id="s10a">
+<div class="sl"><i class="fas fa-microscope"></i> Deep Dive — Pair 1</div>
+<h2 class="st">Nyaya & Vaisheshika</h2>
+<p class="sd">The <b>Realist Pair</b> — both affirm the existence of an external world knowable through perception and inference. Often studied together as they share many metaphysical commitments.</p>
+
+<div class="fg">
+<div class="fc" onclick="this.classList.toggle('flipped')"><div class="fi"><div class="ff"><div class="fic" style="color:var(--accent)"><i class="fas fa-gavel"></i></div><h4>Nyaya (Gautama)</h4><p>School of Logic</p></div><div class="fb"><b>Focus:</b> Valid reasoning, debate, proof. The Indian science of logic. <b>4 pramanas:</b> Perception, Inference, Comparison, Testimony. Introduced the famous <b>5-member syllogism</b> (see mnemonic). Goal: liberation through <b>correct knowledge</b> of the 16 categories (padarthas). The soul attains freedom by understanding true nature of reality.</div></div></div>
+<div class="fc" onclick="this.classList.toggle('flipped')"><div class="fi"><div class="ff"><div class="fic" style="color:var(--accent2)"><i class="fas fa-atom"></i></div><h4>Vaisheshika (Kanada)</h4><p>School of Atomism</p></div><div class="fb"><b>Focus:</b> Metaphysical categories — <b>7 padarthas</b>: Dravya (substance), Guna (quality), Karma (action), Samanya (generality), Vishesha (particularity), Samavaya (inherence), Abhava (non-existence). All physical reality = combinations of <b>4 types of atoms</b> (earth, water, fire, air) + ether, time, space, soul, mind. Kanada proposed atomism centuries before Democritus!</div></div></div>
+</div>
+
+<div class="mn">
+<div class="ml">Nyaya 5-Member Syllogism — "P H U N A"</div>
+<div class="mt">Pratijna · Hetu · Upanaya · Nigamana → Think "PHUNA" like "funnel" — reasoning flows through!</div>
+<div class="mx"><b>P</b>ratijna (Proposition): "There is fire on the hill"<br><b>H</b>etu (Reason): "Because there is smoke"<br><b>U</b>panaya (Application): "Wherever there is smoke, there is fire (e.g., kitchen)"<br><b>N</b>igamana (Conclusion): "Therefore, there is fire on the hill"<br>Note: The Western syllogism has only 3 parts. Nyaya adds the <b>example</b> and restates the proposition — more explicit!</div>
+</div>
+
+<div class="mn">
+<div class="ml">Vaisheshika 7 Categories — "D G K S V S A" → "Drinking Good Karma Saves Very Special Atoms"</div>
+<div class="mt">Dravya · Guna · Karma · Samanya · Vishesha · Samavaya · Abhava</div>
+<div class="mx"><b>D</b>ravya (9 substances: earth, water, fire, air, ether, time, space, soul, mind) · <b>G</b>una (17 qualities: colour, taste, smell, touch, number, etc.) · <b>K</b>arma (5 types of motion) · <b>S</b>amanya (generality — what makes things a class) · <b>V</b>ishesha (particularity — what makes atoms unique) · <b>S</b>amavaya (inherence — the relation between substance and quality) · <b>A</b>bava (non-existence — absence as a real category!).</div>
+</div>
+</section>
+
+<!-- Samkhya & Yoga -->
+<section class="sec" id="s10b">
+<div class="sl"><i class="fas fa-yin-yang"></i> Deep Dive — Pair 2</div>
+<h2 class="st">Samkhya & Yoga</h2>
+<p class="sd">The <b>Analytical Pair</b> — Samkhya provides the theoretical framework (25 tattvas), Yoga provides the practical methodology (8 limbs). Same metaphysics, different approach.</p>
+
+<div class="mn">
+<div class="ml">Samkhya Core — "2 × 25" Trick</div>
+<div class="mt">Two fundamental realities · Twenty-five categories of existence</div>
+<div class="mx"><b>Purusha</b> (pure consciousness — MANY, passive, witness) + <b>Prakriti</b> (primordial matter — ONE, active, creative). Prakriti evolves into <b>23 other tattvas</b> = total 25. <b>Atheistic</b>: no creator God needed — Prakriti evolves on its own for the benefit of Purusha. Liberation = realizing Purusha is separate from Prakriti.</div>
+</div>
+
+<div class="tc p"><i class="fas fa-yin-yang"></i><p><strong>Key insight:</strong> Purusha is the <strong>seer</strong> (conscious witness), Prakriti is the <strong>seen</strong> (material world). The problem = mistaking the seen for the seer. Liberation = discriminative knowledge (viveka) that "I am not this body/mind, I am Purusha."</p></div>
+
+<h3 class="sub">The 25 Tattvas — Evolution of Prakriti</h3>
+<div class="mn">
+<div class="ml">Memory Trick — "M B A S J 5S 5M 5T" — Build it layer by layer!</div>
+<div class="mt">Mahat → Buddhi → Ahamkara → [5 Sense + 5 Motor + 5 Subtle] → 5 Gross Elements</div>
+<div class="mx">From Prakriti evolves: <b>M</b>ahat (cosmic intelligence) → <b>B</b>uddhi (individual intellect) → <b>A</b>hamkara (ego/I-sense) → splits into THREE branches:<br>
+<b>5 Senses:</b> sight, hearing, smell, taste, touch (tanmatras then indriyas)<br>
+<b>5 Motor organs:</b> speech, grasping, locomotion, excretion, reproduction<br>
+<b>5 Subtle elements:</b> sound, touch, form, taste, smell (tanmatras)<br>
+→ then <b>5 Gross elements:</b> ether, air, fire, water, earth<br>
+Total: Prakriti + Mahat + Buddhi + Ahamkara + 5+5+5+5 = <b>25 tattvas</b></div>
+</div>
+
+<h3 class="sub">Yoga — The Eight Limbs (Ashtanga)</h3>
+<div class="mn">
+<div class="ml">Master Trick — "YAMA NIYAMA ASANA PRANAYAMA PRATYAHARA DHARANA DHYANA SAMADHI"</div>
+<div class="mt">Short form: "Y N A P P D D S" → "Your New Apple Pie Provides Deep Delicious Satisfaction"</div>
+<div class="mx"><b>Y</b>ama (5 moral restraints: non-violence, truth, non-stealing, celibacy, non-possessiveness) → <b>N</b>iyama (5 observances: purity, contentment, austerity, study, surrender to God) → <b>A</b>sana (postures) → <b>P</b>ranayama (breath control) → <b>P</b>ratyahara (withdrawal of senses) → <b>D</b>harana (concentration) → <b>D</b>hyana (meditation) → <b>S</b>amadhi (absorption/liberation). First 5 = external, last 3 = internal. Patanjali's Yoga Sutras.</div>
+</div>
+
+<div class="tc o"><i class="fas fa-difference"></i><p><strong>Samkhya vs Yoga key difference:</strong> Samkhya is <strong>atheistic</strong> (no Ishvara), Yoga adds <strong>Ishvara</strong> (a special Purusha, untainted by karma, as object of devotion). Otherwise identical metaphysics. Samkhya = theory, Yoga = practice.</p></div>
+</section>
+
+<!-- Mimamsa & Vedanta -->
+<section class="sec" id="s10c">
+<div class="sl"><i class="fas fa-fire-flame-curved"></i> Deep Dive — Pair 3</div>
+<h2 class="st">Mimamsa & Vedanta</h2>
+<p class="sd">The <b>Vedic Pair</b> — both grounded in Vedic exegesis but with radically different priorities: Mimamsa = ritual action, Vedanta = liberating knowledge.</p>
+
+<div class="fg">
+<div class="fc" onclick="this.classList.toggle('flipped')"><div class="fi"><div class="ff"><div class="fic" style="color:var(--accent5)"><i class="fas fa-fire-flame-curved"></i></div><h4>Mimamsa (Jaimini)</h4><p>Vedic Ritualism</p></div><div class="fb"><b>Focus:</b> Correct interpretation of <b>Vedic injunctions</b> (vidhi). Dharma = performance of Vedic rituals. Emphasizes <b>karma-kanda</b> (ritual section of Vedas). Key concepts: <b>Apurva</b> (the unseen force generated by ritual that produces results later), <b>Arthavada</b> (explanatory passages), <b>eternality of the Vedas</b> (not authored by any person or God). Very strong on linguistic philosophy — how words mean what they mean.</div></div></div>
+<div class="fc" onclick="this.classList.toggle('flipped')"><div class="fi"><div class="ff"><div class="fic" style="color:var(--accent)"><i class="fas fa-sun"></i></div><h4>Vedanta</h4><p>Upanishadic Philosophy</p></div><div class="fb"><b>Focus:</b> The <b>Upanishads</b> (jnana-kanda / knowledge section). Three major sub-schools with very different answers to the same question: What is the relationship between Brahman (ultimate reality) and Atman (individual self)? Vedanta = "end/conclusion of the Vedas."</div></div></div>
+</div>
+
+<h3 class="sub">Three Sub-Schools of Vedanta — "A V D" → "AVoid Dual"</h3>
+<div class="mn">
+<div class="ml">Memory Trick — "A V D" → "Avoid Dual" (Advaita avoids duality!)</div>
+<div class="mt">Advaita (Non-dual) · Vishishtadvaita (Qualified Non-dual) · Dvaita (Dual)</div>
+<div class="mx"><b>A</b>dvaita (Shankara): Brahman = Atman, <b>no difference</b>. World is <b>Maya</b> (appearance). Only Brahman is real. "Brahma satyam jagan mithya."<br><b>V</b>ishishtadvaita (Ramanuja): Brahman + individual souls + matter = <b>qualified non-dual</b>. Souls are parts of Brahman like body parts of a whole. World is <b>real</b>.<br><b>D</b>vaita (Madhva): Brahman and souls are <b>eternally different</b>. Complete dualism. God (Vishnu) is supreme, souls are dependent but distinct.</div>
+</div>
+
+<table class="ct"><thead><tr><th>School</th><th>Thinker</th><th>Brahman-Atman Relation</th><th>World Status</th><th>Keyword</th></tr></thead>
+<tbody>
+<tr><td><span class="tag tg">Advaita</span></td><td>Shankara</td><td>Identical — no difference</td><td>Maya (illusory appearance)</td><td>Non-dual</td></tr>
+<tr><td><span class="tag tb">Vishishtadvaita</span></td><td>Ramanuja</td><td>Qualified non-dual — parts of whole</td><td>Real (body of Brahman)</td><td>Qualified</td></tr>
+<tr><td><span class="tag tr">Dvaita</span></td><td>Madhva</td><td>Eternally different</td><td>Real but dependent</td><td>Dual</td></tr>
+</tbody></table>
+</section>
+
+<!-- LECTURE 11: Heterodox Schools -->
+<section class="sec" id="s11">
+<div class="sl"><i class="fas fa-bolt"></i> Lecture 11</div>
+<h2 class="st">Heterodox Schools (Nastika Darshana)</h2>
+<p class="sd">"Nastika" = <b>do not accept Vedic authority</b>. Three major schools, each with radically different approaches to knowledge, reality, and liberation.</p>
+
+<div class="mn">
+<div class="ml">Memory Trick — "C B J" → "Can't Believe Jargon"</div>
+<div class="mt">Charvaka · Buddhism · Jainism</div>
+<div class="mx">They <b>can't believe</b> the Vedic "jargon" — reject Vedic authority. But each for very different reasons: Charvaka rejects religion entirely, Buddhism rejects eternal self, Jainism accepts soul but not Vedas.</div>
+</div>
+
+<div class="fg">
+<div class="fc" onclick="this.classList.toggle('flipped')"><div class="fi"><div class="ff"><div class="fic" style="color:var(--accent2)"><i class="fas fa-wine-glass"></i></div><h4>Charvaka / Lokayata</h4><p>Materialist skepticism</p></div><div class="fb"><b>Only pramana = Perception.</b> Reject inference, testimony, everything else. "No afterlife, no soul, no God — only the 4 elements (earth, water, fire, air)." Consciousness emerges from material combination (like intoxication from wine). <b>Ethics:</b> "While life lasts, live happily" — hedonistic. The most radical materialist school in world philosophy.</div></div></div>
+<div class="fc" onclick="this.classList.toggle('flipped')"><div class="fi"><div class="ff"><div class="fic" style="color:var(--accent)"><i class="fas fa-dharmachakra"></i></div><h4>Buddhism</h4><p>Middle Way</p></div><div class="fb"><b>Founded by Siddhartha Gautama.</b> Four Noble Truths: (1) Dukkha (suffering exists), (2) Samudaya (cause = craving), (3) Nirodha (cessation possible), (4) Magga (path = 8-fold path). <b>Anatman</b>: no permanent self. <b>Dependent Origination</b>: everything arises from conditions. <b>Two pramanas:</b> perception + inference. Nirvana = extinguishing craving.</div></div></div>
+<div class="fc" onclick="this.classList.toggle('flipped')"><div class="fi"><div class="ff"><div class="fic" style="color:var(--accent3)"><i class="fas fa-hands-praying"></i></div><h4>Jainism</h4><p>Absolute non-violence</p></div><div class="fb"><b>Founded by Mahavira.</b> Reality has <b>2 eternal principles</b>: Jiva (conscious souls — infinite) + Ajiva (non-conscious matter). <b>Anekantavada</b>: reality has <b>multiple perspectives</b> (seven-fold predication / syadvada). <b>Ahimsa</b> (non-violence) taken to absolute extreme. Three pramanas: perception, inference, testimony. Liberation through <b>kevala-jnana</b> (omniscience) + ascetic practice.</div></div></div>
+</div>
+
+<div class="mn">
+<div class="ml">Buddhist Four Noble Truths — "D S N M" → "Do Something New, Man!"</div>
+<div class="mt">Dukkha · Samudaya · Nirodha · Magga</div>
+<div class="mx"><b>D</b>ukkha = suffering exists (birth, sickness, aging, death, not getting what you want)<br><b>S</b>amudaya = cause of suffering = craving/thirst (tanha)<br><b>N</b>irodha = cessation of suffering is possible (by eliminating craving)<br><b>M</b>agga = the path = <b>Noble Eightfold Path</b> (right view, intention, speech, action, livelihood, effort, mindfulness, concentration)</div>
+</div>
+
+<div class="mn">
+<div class="ml">Jainism Key — "A A A" → "Always Avoid Attachment"</div>
+<div class="mt">Anekantavada · Ahimsa · Aparigraha</div>
+<div class="mx"><b>A</b>nekantavada = <b>many-sidedness of reality</b> (no single viewpoint captures truth — syadvada: "in some way, it is; in some way, it is not"). <b>A</b>himsa = <b>absolute non-violence</b> (even sweeping the path to avoid killing insects). <b>A</b>parigraha = <b>non-possessiveness</b> (minimize attachments to material things).</div>
+</div>
+</section>
+
+<!-- LECTURE 12: Formal Logic -->
+<section class="sec" id="s12">
+<div class="sl"><i class="fas fa-code-branch"></i> Lecture 12</div>
+<h2 class="st">Formal Logic</h2>
+<p class="sd">Logic = the <b>"grammar" of rational thought</b>. Formal logic abstracts from content to study the <b>form</b> of valid reasoning. The foundation of all philosophical argumentation.</p>
+
+<h3 class="sub">Categorical Propositions — The Square of Opposition</h3>
+<div class="mn">
+<div class="ml">Memory Trick — "A E I O" → "All Elephants Are Orange" (but actually...)</div>
+<div class="mt">A = Universal Affirmative · E = Universal Negative · I = Particular Affirmative · O = Particular Negative</div>
+<div class="mx"><b>A</b>: "All S is P" (All humans are mortal)<br><b>E</b>: "No S is P" (No humans are immortal)<br><b>I</b>: "Some S is P" (Some humans are wise)<br><b>O</b>: "Some S is not P" (Some humans are not wise)<br><br><b>Square of Opposition relations:</b> A vs O = contradictories (one must be true, one false). E vs I = contradictories. A vs E = contraries (can't both be true, CAN both be false). I vs O = subcontraries (can't both be false, CAN both be true). A→I and E→O = subalternation (truth flows down).</div>
+</div>
+
+<div class="cg">
+<div class="cc"><div class="cl">Type A</div><h5>Universal Affirmative</h5><p>"All S is P"</p><div class="ce">All philosophers are thinkers.</div></div>
+<div class="cc"><div class="cl">Type E</div><h5>Universal Negative</h5><p>"No S is P"</p><div class="ce">No rocks are conscious.</div></div>
+<div class="cc"><div class="cl">Type I</div><h5>Particular Affirmative</h5><p>"Some S is P"</p><div class="ce">Some students are athletes.</div></div>
+<div class="cc"><div class="cl">Type O</div><h5>Particular Negative</h5><p>"Some S is not P"</p><div class="ce">Some politicians are honest... wait.</div></div>
+</div>
+
+<h3 class="sub">Categorical Syllogism</h3>
+<div class="def">A syllogism has <b>3 terms</b> (Major, Minor, Middle) and <b>3 propositions</b> (2 premises + 1 conclusion). The <b>Middle term</b> appears in both premises but NOT in the conclusion — it's the bridge.</div>
+
+<div class="mn">
+<div class="ml">Valid Syllogism Structure — "M P / S M ∴ S P"</div>
+<div class="mt">Major premise contains M+P · Minor premise contains S+M · Conclusion contains S+P</div>
+<div class="mx"><b>Example:</b><br>Major: All humans (M) are mortal (P) → [A proposition]<br>Minor: Socrates (S) is human (M) → [A proposition]<br>Conclusion: Socrates (S) is mortal (P) → [A proposition]<br><br>This is a <b>Barbara</b> syllogism (AAA-1) — the most famous valid form. <b>Trick:</b> Middle term "humans" appears in BOTH premises but vanishes in the conclusion — it did its job and disappeared!</div>
+</div>
+
+<h3 class="sub">Truth Tables — AND, OR, IF-THEN, NOT</h3>
+<div class="mn">
+<div class="ml">Memory Trick — Logical Connectives</div>
+<div class="mt">∧ (AND) = both true → true · ∨ (OR) = at least one true → true · → (IF-THEN) = only false when T→F · ¬ (NOT) = flip it</div>
+<div class="mx"><b>Conjunction (∧):</b> T∧T=T, everything else F. "Both must agree."<br><b>Disjunction (∨):</b> F∨F=F, everything else T. "Only fails if ALL fail."<br><b>Conditional (→):</b> Only T→F = F! Everything else T. "The ONLY way an if-then fails: true promise, false result." Think: "If I study, I'll pass" — fails only if you studied AND failed.<br><b>Negation (¬):</b> Flip: ¬T=F, ¬F=T.</div>
+</div>
+
+<div class="tc b"><i class="fas fa-lightbulb"></i><p><strong>The T→F rule is the #1 exam trap!</strong> Many students think "if P then Q" means P must be true. No! If P is false, the conditional is automatically true regardless of Q. "If pigs fly, then 2+2=5" is technically TRUE (because pigs don't fly, the promise is never tested).</p></div>
+</section>
+
+<!-- LECTURE 13: Logical Fallacies -->
+<section class="sec" id="s13">
+<div class="sl"><i class="fas fa-triangle-exclamation"></i> Lecture 13</div>
+<h2 class="st">Logical Fallacies</h2>
+<p class="sd">Fallacies = <b>errors in reasoning that seem persuasive but are invalid</b>. Knowing them is essential for critical thinking and for detecting bad arguments in everyday life, politics, and media.</p>
+
+<div class="mn">
+<div class="ml">Two Categories — "F I" → "Fallacy Investigation"</div>
+<div class="mt">Formal (structural error) · Informal (content/context error)</div>
+<div class="mx"><b>Formal fallacies:</b> Error in the logical <b>form/structure</b> — detectable from form alone. Example: affirming the consequent (If P then Q; Q; therefore P — INVALID).<br><b>Informal fallacies:</b> Error in the <b>content, context, or use</b> of language — requires understanding meaning. Example: ad hominem, straw man, appeal to authority.</div>
+</div>
+
+<h3 class="sub">Essential Informal Fallacies — "A S A A B T E A"</h3>
+<div class="mn">
+<div class="ml">Memory Trick — "ASSAULT TEA" — fallacies assault good reasoning!</div>
+<div class="mt">Ad Hominem · Straw Man · Slippery Slope · Appeal to Authority · Begging the Question · Tu Quoque · Equivocation · Appeal to Ignorance</div>
+<div class="mx"><b>A</b>d Hominem: "You're stupid, so your argument is wrong" — attacks the person, not the argument.<br><b>S</b>traw Man: Misrepresent opponent's view, then attack the distortion.<br><b>S</b>lippery Slope: "If A, then Z" without showing each step is likely.<br><b>A</b>ppeal to Authority: "Expert X says Y, so Y is true" — even when X isn't qualified or experts disagree.<br><b>B</b>egging the Question (Petitio Principii): Conclusion assumed in premises — circular reasoning.<br><b>T</b>u Quoque: "You do it too!" — deflecting criticism by accusing the critic.<br><b>E</b>quivocation: Using a word with two meanings in different senses in the same argument.<br><b>A</b>ppeal to Ignorance: "Not proven false, so must be true" (or vice versa).</div>
+</div>
+
+<h3 class="sub">Essential Formal Fallacies</h3>
+<div class="fg">
+<div class="fc" onclick="this.classList.toggle('flipped')"><div class="fi"><div class="ff"><div class="fic" style="color:var(--accent2)"><i class="fas fa-arrow-right"></i></div><h4>Affirming the Consequent</h4><p>Form: P→Q, Q, ∴ P</p></div><div class="fb"><b>INVALID.</b> "If it rains, ground is wet. Ground is wet. Therefore it rained." — Wrong! Maybe sprinklers ran. The consequent (Q) can be true for many reasons, not just P.</div></div></div>
+<div class="fc" onclick="this.classList.toggle('flipped')"><div class="fi"><div class="ff"><div class="fic" style="color:var(--accent2)"><i class="fas fa-arrow-left"></i></div><h4>Denying the Antecedent</h4><p>Form: P→Q, ¬P, ∴ ¬Q</p></div><div class="fb"><b>INVALID.</b> "If king, then powerful. Not king. Therefore not powerful." — Wrong! A general can be powerful without being king. Negating P doesn't negate Q.</div></div></div>
+<div class="fc" onclick="this.classList.toggle('flipped')"><div class="fi"><div class="ff"><div class="fic" style="color:var(--accent2)"><i class="fas fa-circle-xmark"></i></div><h4>Undistributed Middle</h4><p>Middle term not universal in either premise</p></div><div class="fb"><b>INVALID.</b> "All dogs are animals. All cats are animals. Therefore all dogs are cats." The middle term "animals" is not universal in either premise — it doesn't connect S and P properly.</div></div></div>
+<div class="fc" onclick="this.classList.toggle('flipped')"><div class="fi"><div class="ff"><div class="fic" style="color:var(--accent3)"><i class="fas fa-check-circle"></i></div><h4>Valid: Modus Ponens</h4><p>Form: P→Q, P, ∴ Q</p></div><div class="fb"><b>VALID!</b> "If it rains, ground is wet. It rains. Therefore ground is wet." This is the correct way to use a conditional — affirm the antecedent.</div></div></div>
+<div class="fc" onclick="this.classList.toggle('flipped')"><div class="fi"><div class="ff"><div class="fic" style="color:var(--accent3)"><i class="fas fa-check-circle"></i></div><h4>Valid: Modus Tollens</h4><p>Form: P→Q, ¬Q, ∴ ¬P</p></div><div class="fb"><b>VALID!</b> "If it rains, ground is wet. Ground is NOT wet. Therefore it did NOT rain." Deny the consequent to deny the antecedent — this IS valid (unlike denying the antecedent directly).</div></div></div>
+</div>
+
+<div class="mn">
+<div class="ml">Trick — Valid vs Invalid Conditional Forms</div>
+<div class="mt">Two VALID: "Affirm Antecedent" & "Deny Consequent" · Two INVALID: "Affirm Consequent" & "Deny Antecedent"</div>
+<div class="mx">Think: you can only go <b>FORWARD along the arrow</b> (affirm P→get Q) or <b>BACKWARD against the arrow</b> (deny Q→deny P). Going the wrong way in either direction = fallacy!<br><b>Valid:</b> P→Q, P ∴ Q (forward ✓) | P→Q, ¬Q ∴ ¬P (backward ✓)<br><b>Invalid:</b> P→Q, Q ∴ P (backward from Q ✗) | P→Q, ¬P ∴ ¬Q (forward from ¬P ✗)</div>
+</div>
+</section>
+
+<!-- ===== WEEK 4 ===== -->
+
+<!-- LECTURE 14: Descartes -->
+<section class="sec" id="s14">
+<div class="sl"><i class="fas fa-brain"></i> Lecture 14 — Week 4</div>
+<h2 class="st">Rene Descartes (1596-1650)</h2>
+<p class="sd">The <b>father of modern philosophy</b>. Launched the modern period with his method of radical doubt and his famous "Cogito." His rationalism set the agenda for all subsequent modern philosophy.</p>
+
+<div class="mn">
+<div class="ml">Descartes' Journey — "D C G D" → "Doubt Completely, God Discovered"</div>
+<div class="mt">Doubt → Cogito → God → Dualism</div>
+<div class="mx"><b>D</b>oubt everything (methodological skepticism) → <b>C</b>ogito ergo sum (I think, therefore I am — the one indubitable truth) → <b>G</b>od's existence proved (as guarantor of truth) → <b>D</b>ualism (mind and body as two distinct substances). This is the architecture of Descartes' <b>Meditations on First Philosophy</b>.</div>
+</div>
+
+<h3 class="sub">Method of Radical Doubt</h3>
+<div class="mn">
+<div class="ml">Three Waves of Doubt — "S D E" → "Some Dreams Exaggerate"</div>
+<div class="mt">Senses · Dream · Evil Demon</div>
+<div class="mx"><b>Wave 1 — Senses:</b> Senses sometimes deceive (optical illusion, mirage) → can't fully trust them.<br><b>Wave 2 — Dream:</b> How do I know I'm not dreaming RIGHT NOW? No definitive criterion to distinguish waking from dreaming.<br><b>Wave 3 — Evil Demon:</b> What if an all-powerful evil demon is deceiving me about EVERYTHING — even mathematics, even "I think"? This is <b>hyperbolic doubt</b> — doubt pushed to its absolute limit.</div>
+</div>
+
+<div class="tc r"><i class="fas fa-bolt"></i><p><strong>The Cogito:</strong> Even if the evil demon deceives me about everything, <strong>"I am being deceived"</strong> means I must exist to be deceived. "I think, therefore I am" (Cogito ergo sum) survives ALL three waves of doubt. It is the <strong>archimedean point</strong> — the firm foundation upon which knowledge can be rebuilt.</p></div>
+
+<h3 class="sub">Descartes' Proofs of God</h3>
+<div class="fg">
+<div class="fc" onclick="this.classList.toggle('flipped')"><div class="fi"><div class="ff"><div class="fic" style="color:var(--accent)"><i class="fas fa-stamp"></i></div><h4>Trademark Argument</h4><p>From Meditation 3</p></div><div class="fb">I have the idea of an <b>infinite, perfect being</b> in my mind. I am finite and imperfect. A finite being cannot produce the idea of infinity. Therefore, the cause of this idea must be an <b>actually infinite being</b> = God. Like a "trademark" stamped on my mind by the creator.</div></div></div>
+<div class="fc" onclick="this.classList.toggle('flipped')"><div class="fi"><div class="ff"><div class="fic" style="color:var(--accent4)"><i class="fas fa-triangle-exclamation"></i></div><h4>Ontological Argument</h4><p>From Meditation 5</p></div><div class="fb">God, by definition, possesses <b>all perfections</b>. Existence is a perfection. Therefore, God necessarily exists. Just as the essence of a triangle includes having 3 sides, the essence of God includes existence. (Adapted from Anselm's earlier version.)</div></div></div>
+</div>
+
+<h3 class="sub">Cartesian Dualism</h3>
+<div class="def">
+<b>Two substances:</b> <b>Res cogitans</b> (thinking thing — mind/soul: unextended, indivisible, conscious) and <b>Res extensa</b> (extended thing — body/matter: extended, divisible, mechanistic). They interact through the <b>pineal gland</b> (Descartes' best guess). This creates the infamous <b>mind-body problem</b>: how can two completely different substances interact?</div>
+
+<div class="mn">
+<div class="ml">Trick — Res Cogitans vs Res Extensa</div>
+<div class="mt">"C C E E" → Cogitans = Conscious, unextended | Extensa = Extended, unconscious</div>
+<div class="mx"><b>Res Cogitans:</b> <b>C</b>onscious + <b>C</b>an't be divided (indivisible). Think: a <b>C</b>loud of thought — no physical dimensions.<br><b>Res Extensa:</b> <b>E</b>xtended in space + <b>E</b>mptily unconscious (no thought). Think: <b>E</b>xactly measurable — has length, breadth, depth but no mind.</div>
+</div>
+</section>
+
+<!-- LECTURE 15: Spinoza & Leibniz -->
+<section class="sec" id="s15">
+<div class="sl"><i class="fas fa-infinity"></i> Lecture 15</div>
+<h2 class="st">Spinoza & Leibniz</h2>
+<p class="sd">Two radical rationalist responses to Descartes' dualism. Both reject the mind-body split but in dramatically different ways.</p>
+
+<div class="mn">
+<div class="ml">Memory Trick — "S L" → "Substance Ladder"</div>
+<div class="mt">Spinoza = ONE substance (monism) · Leibniz = INFINITE substances (pluralism)</div>
+<div class="mx">Descartes said <b>two</b> substances (mind + body). <b>Spinoza</b> says: why stop at two? There can only be <b>ONE</b> — God/Nature (Deus sive Natura). <b>Leibniz</b> says: there are actually <b>infinitely many</b> — monads (simple, windowless substances). Descartes = 2, Spinoza = 1, Leibniz = ∞. Think: <b>2 → 1 → ∞</b>!</div>
+</div>
+
+<div class="fg">
+<div class="fc" onclick="this.classList.toggle('flipped')"><div class="fi"><div class="ff"><div class="fic" style="color:var(--accent3)"><i class="fas fa-infinity"></i></div><h4>Spinoza (1632-1677)</h4><p>Substance Monism</p></div><div class="fb"><b>Only ONE substance</b> = God or Nature (Deus sive Natura). Everything else = <b>modes</b> (modifications) of this single substance. Mind and body are <b>not two things</b> — they are the same thing described in two ways (parallelism: "the order and connection of ideas is the same as the order and connection of things"). God is <b>not a personal being</b> but the infinite system of nature. Ethics = understanding this system, achieving <b>intellectual love of God</b> (amor dei intellectualis). Pantheism.</div></div></div>
+<div class="fc" onclick="this.classList.toggle('flipped')"><div class="fi"><div class="ff"><div class="fic" style="color:var(--accent4)"><i class="fas fa-circle-dot"></i></div><h4>Leibniz (1646-1716)</h4><p>Monadology</p></div><div class="fb"><b>Reality = infinite monads</b> (simple, indivisible, immaterial, "windowless" substances). No causation between monads — they're synchronized by <b>pre-established harmony</b> (like two clocks set to same time by God). Each monad reflects the entire universe from its own perspective. <b>Best of all possible worlds:</b> God, being perfectly good and powerful, created the best world logically possible (voluntarism limited by reason). Famous target of Voltaire's Candide satire.</div></div></div>
+</div>
+
+<div class="tc o"><i class="fas fa-arrows-left-right"></i><p><strong>Quick comparison:</strong> Descartes = 2 substances (dualism), Spinoza = 1 substance (monism/pantheism), Leibniz = ∞ substances (pluralism/monadology). Spinoza solves mind-body by saying they're the SAME thing. Leibniz solves it by saying they don't interact at all — just appear synchronized.</p></div>
+</section>
+
+<!-- LECTURE 16: Locke & Berkeley -->
+<section class="sec" id="s16">
+<div class="sl"><i class="fas fa-hand"></i> Lecture 16</div>
+<h2 class="st">Locke & Berkeley</h2>
+<p class="sd">The empiricist revolt against rationalism begins. All knowledge from experience — but how far can this principle be pushed?</p>
+
+<div class="mn">
+<div class="ml">Memory Trick — "L B H" → "Let's Build Houses" (from sensory bricks!)</div>
+<div class="mt">Locke (moderate empiricism) · Berkeley (idealism) · Hume (skepticism)</div>
+<div class="mx">The three British empiricists in order of increasing radicalism. <b>Locke:</b> starts from experience but keeps external world. <b>Berkeley:</b> pushes further — if all we know is ideas, maybe only ideas exist! <b>Hume:</b> pushes to the limit — even the self and causation dissolve under scrutiny.</div>
+</div>
+
+<h3 class="sub">John Locke (1632-1704)</h3>
+<div class="def">
+<b>Tabula Rasa</b> (blank slate): the mind at birth has NO innate ideas. All ideas come from <b>experience</b> — either <b>sensation</b> (external experience via senses) or <b>reflection</b> (internal experience of mental operations: thinking, doubting, believing, willing). Simple ideas (from one sense: yellow, hot; from multiple senses: motion, space; from reflection: thinking, willing) combine into <b>complex ideas</b> (substance, mode, relation).</div>
+
+<div class="mn">
+<div class="ml">Locke's Ideas — "S R S C" → "Simple Rules Shape Complex"</div>
+<div class="mt">Sensation · Reflection · Simple ideas · Complex ideas (3 types)</div>
+<div class="mx"><b>S</b>ensation (external: colors, sounds, textures) + <b>R</b>eflection (internal: thinking, doubting, willing) → produce <b>S</b>imple ideas (the building blocks, cannot be created or destroyed by the mind) → mind <b>combines, compares, abstracts</b> to form <b>C</b>omplex ideas: <b>Substances</b> (a thing existing independently), <b>Modes</b> (dependencies on substances: beauty, triangle), <b>Relations</b> (cause-effect, identity-difference).</div>
+</div>
+
+<div class="mn">
+<div class="ml">Locke: Primary vs Secondary Qualities (again!)</div>
+<div class="mt">Primary = in the object itself · Secondary = in the perceiver</div>
+<div class="mx"><b>Primary:</b> solidity, extension, figure, motion/rest, number — these are <b>resemblances</b> of qualities actually in the object.<br><b>Secondary:</b> colors, sounds, tastes, smells, warmth/cold — these are <b>NOT in the object</b> but are "powers" in the object to produce sensations in us.<br>Locke's key move: primary qualities give us <b>reliable knowledge</b> of the external world; secondary qualities are <b>subjective</b>. But: Locke still believes the <b>material substance</b> exists "out there" — he just can't tell us much about what it IS in itself ("something, I know not what" — substratum).</div>
+</div>
+
+<div class="sep"></div>
+<h3 class="sub">George Berkeley (1685-1753)</h3>
+<div class="mn">
+<div class="ml">Berkeley's Core — "E S I P" → "Every Single Idea Perceived"</div>
+<div class="mt">Esse est percipi — To be is to be perceived</div>
+<div class="mx"><b>If all knowledge = ideas from experience, and we never experience "matter" directly (only ideas), then MATTER DOESN'T EXIST.</b> This is Berkeley's radical conclusion. "Esse est percipi" = the very existence of things consists in their being perceived. No perception = no existence. Objects exist <b>only as collections of ideas in minds</b>.</div>
+</div>
+
+<div class="tc r"><i class="fas fa-bomb"></i><p><strong>Berkeley's attack on abstract matter:</strong> We can never experience "matter" — only ideas (colors, shapes, sounds). So "matter" as an unthinking, unperceiving substance existing outside minds is a <strong>meaningless concept</strong>. It's like saying "the invisible, intangible, imperceptible cause of everything" — a contradiction!</p></div>
+
+<div class="mn">
+<div class="ml">Berkeley's Answer to "What happens when no one looks?" — "G P"</div>
+<div class="mt">God Perceives everything — always!</div>
+<div class="mx">Objection: "So a tree ceases to exist when I close my eyes?" Berkeley: No! <b>God is always perceiving</b> everything. When you stop looking, God continues to perceive the tree. The order and regularity of nature is maintained by God's perception. This is how Berkeley is both an <b>idealist</b> (only ideas exist) AND preserves the <b>reality</b> of the world — God's perception guarantees it. Clever move!</div>
+</div>
+</section>
+
+<!-- LECTURE 17: Hume -->
+<section class="sec" id="s17">
+<div class="sl"><i class="fas fa-question-circle"></i> Lecture 17</div>
+<h2 class="st">David Hume (1711-1776)</h2>
+<p class="sd">The most radical empiricist. Pushed empiricism to its <b>skeptical conclusions</b> — and in doing so, woke Kant from his "dogmatic slumber." Hume's target: causation, the self, and the foundations of all empirical knowledge.</p>
+
+<div class="mn">
+<div class="ml">Hume's Fork — "R M" → "Relations or Matters"</div>
+<div class="mt">Relations of Ideas · Matters of Fact</div>
+<div class="mx"><b>Relations of Ideas:</b> True by definition/logic alone. Knowable a priori. Denial is <b>contradictory</b>. Examples: "2+2=4," "All bachelors are unmarried," "Triangles have 3 sides." (Like analytic truths.)<br><b>Matters of Fact:</b> True based on experience. Knowable only a posteriori. Denial is <b>possible</b> (not contradictory). Examples: "The sun will rise tomorrow," "Water boils at 100°C." (Like synthetic truths.)<br><b>Everything</b> falls into one of these two categories. If something doesn't fit either — it's <b>meaningless</b>!</div>
+</div>
+
+<div class="tc r"><i class="fas fa-skull"></i><p><strong>The Bomb:</strong> Where does <b>causation</b> ("A causes B") fit? It's not a Relation of Ideas (denying "fire causes heat" isn't contradictory). It's not directly experienced as a Matter of Fact (you see fire, you feel heat — but you NEVER see the "causal connection" itself). So <b>causation = meaningless?</b> Hume's answer: it's a HABIT of the mind, not a rational inference!</p></div>
+
+<h3 class="sub">Hume on Causation — The Centrepiece</h3>
+<div class="mn">
+<div class="ml">Memory Trick — "C P N" → "Constant, Psychological, Not-rational"</div>
+<div class="mt">Constant conjunction · Psychological habit · Not logically necessary</div>
+<div class="mx">What we ACTUALLY observe: event A, then event B, repeatedly = <b>Constant Conjunction</b>. We NEVER observe a necessary connection between them. The feeling of "necessity" is a <b>psychological habit</b> — after seeing A→B enough times, the mind <b>automatically expects</b> B when A appears. This expectation is <b>not rationally justified</b> — it's a product of <b>custom/habit</b> (nature, not reason). "Custom is the great guide of human life."</div>
+</div>
+
+<div class="def">
+<b>Hume's three principles of association of ideas:</b> How does the mind connect ideas? Three mechanisms: (1) <b>Resemblance</b> — a picture makes you think of the person, (2) <b>Contiguity</b> in time/space — thinking of one room leads to thinking of the next, (3) <b>Cause and Effect</b> — thinking of a wound leads to thinking of pain. These are the <b>"gentle forces"</b> that govern all our thinking.</div>
+
+<h3 class="sub">Hume on the Self — "Bundle Theory"</h3>
+<div class="mn">
+<div class="ml">Memory Trick — "B O M" → "Bundle Of Memories"</div>
+<div class="mt">No enduring self — just a bundle of perceptions</div>
+<div class="mx">When I look inward, I never find a "self" — I only find <b>particular perceptions</b> (thoughts, feelings, sensations) that succeed each other. There is NO underlying "self" that has these perceptions — <b>the self IS the bundle</b>. Like a theater where you see actors but never the stage itself. The idea of a permanent, unified self is a <b>fiction</b> produced by the imagination's tendency to confuse similarity with identity.</div>
+</div>
+
+<div class="tc"><i class="fas fa-bed"></i><p><strong>Kant's reaction:</strong> "Hume woke me from my dogmatic slumber." Kant realized that if Hume is right, all empirical science (including Newton's physics) has no rational foundation. Kant's entire Critical Philosophy is a response to Hume's skepticism — trying to save science while acknowledging empiricism's insights.</p></div>
+</section>
+
+<!-- LECTURE 18: Kant -->
+<section class="sec" id="s18">
+<div class="sl"><i class="fas fa-star"></i> Lecture 18</div>
+<h2 class="st">Immanuel Kant (1724-1804)</h2>
+<p class="sd">The <b>synthesizer</b> who attempted to reconcile rationalism and empiricism. His "Copernican Revolution" in philosophy: the mind doesn't passively receive reality — it <b>actively structures</b> it.</p>
+
+<div class="mn">
+<div class="ml">Kant's Core Revolution — "C R S" → "Copernican Revolution Saves science"</div>
+<div class="mt">Conforming objects → to Reason's Structures</div>
+<div class="mx">Copernicus: Earth doesn't revolve around the sun — sun appears to revolve because we're ON the earth. Kant: <b>objects don't conform to our knowledge — our knowledge conforms to the structures of our mind</b>. The mind imposes <b>forms</b> on raw sensory data. This saves science: the necessary structures (causation, substance, etc.) are contributed by the mind, not found in experience — but they're still objectively valid for ALL human experience.</div>
+</div>
+
+<h3 class="sub">Transcendental Aesthetic — Space and Time</h3>
+<div class="mn">
+<div class="ml">Memory Trick — "S T = F O M" → "Space & Time = Forms Of Mind"</div>
+<div class="mt">Space and Time are NOT features of reality — they are forms of human intuition</div>
+<div class="mx"><b>Space:</b> Not a feature of things-in-themselves, but the <b>form of OUTER intuition</b>. We can't perceive anything except IN space.<br><b>Time:</b> Not a feature of things-in-themselves, but the <b>form of INNER intuition</b> (and indirectly, of all appearances). We can't experience anything except IN time.<br><b>Proof:</b> You can imagine empty space but not space without you perceiving it. You can imagine empty time but not time without you experiencing it. Therefore space/time = <b>subjective conditions</b> of perception, not objective features of reality.</div>
+</div>
+
+<h3 class="sub">Transcendental Analytic — Categories of Understanding</h3>
+<div class="mn">
+<div class="ml">Memory Trick — "Q S R U P C A N D J" → "Quite Smart Readers Understand Philosophy's Core And Never Doubt Judgments"</div>
+<div class="mt">Quantity · Quality · Relation · Modality — 4 groups, 3 each = 12 categories</div>
+<div class="mx"><b>Quantity:</b> Unity, Plurality, Totality<br><b>Quality:</b> Reality, Negation, Limitation<br><b>Relation:</b> Substance-Accident, Cause-Effect, Reciprocity<br><b>Modality:</b> Possibility-Impossibility, Existence-Non-existence, Necessity-Contingency<br><br>These 12 categories are the <b>concepts the mind applies to sensory data</b> to make experience possible. Without them, raw sensation would be a chaos. <b>Causation</b> is a category — that's how Kant "saves" it from Hume!</div>
+</div>
+
+<h3 class="sub">Phenomena vs Noumena</h3>
+<div class="mn">
+<div class="ml">Memory Trick — "P N" → "Perceived vs Not-perceivable"</div>
+<div class="mt">Phenomena (appearances) · Noumena (things-in-themselves)</div>
+<div class="mx"><b>Phenomena:</b> Things AS THEY APPEAR to us, structured by our forms of intuition (space/time) and categories (causation, substance, etc.). This is the world of <b>possible experience</b> — where science operates. We CAN have knowledge here.<br><b>Noumena:</b> Things AS THEY ARE IN THEMSELVES, independent of our cognitive structures. We can <b>THINK</b> this concept but can <b>NEVER KNOW</b> it. Any attempt to apply categories to noumena produces <b>antinomies</b> (contradictions).<br><br>The boundary: we can know phenomena, not noumena. But we CAN'T prove noumena don't exist — we just can't know them.</div>
+</div>
+
+<h3 class="sub">The Categorical Imperative (Ethics)</h3>
+<div class="mn">
+<div class="ml">Memory Trick — "U H K" → "You Have to Know Kant's 3 Formulas"</div>
+<div class="mt">Universal Law · Humanity as End · Kingdom of Ends</div>
+<div class="mx"><b>Formula 1 — Universal Law:</b> "Act only according to that maxim which you can at the same time will to become a universal law." (If everyone did this, would it work?)<br><b>Formula 2 — Humanity as End:</b> "Act so that you treat humanity, whether in yourself or in another, always as an <b>end</b> and never merely as a <b>means</b>." (Don't use people as tools.)<br><b>Formula 3 — Kingdom of Ends:</b> "Act as if you were legislating universal laws for a <b>kingdom of rational beings</b>." (Imagine a society where everyone is both legislator and subject.)<br><br>Kantian ethics is <b>deontological</b>: right action depends on the <b>principle/intention</b> (maxim), NOT on consequences. A good will is the only thing good without qualification.</div>
+</div>
+
+<div class="tc o"><i class="fas fa-trophy"></i><p><strong>Kant's achievement:</strong> Saved Newtonian science from Humean skepticism (categories make causation necessary for experience), limited human knowledge to phenomena (blocking metaphysical speculation), and grounded ethics in pure reason (the categorical imperative). The most influential philosophical system since Aristotle.</p></div>
+</section>
+
+<!-- LECTURE 19: Critical Thinking -->
+<section class="sec" id="s19">
+<div class="sl"><i class="fas fa-search"></i> Lecture 19</div>
+<h2 class="st">Critical Thinking Tools</h2>
+<p class="sd">Practical application of philosophical logic to everyday reasoning. How to <b>analyze, evaluate, and construct</b> arguments effectively.</p>
+
+<h3 class="sub">Anatomy of an Argument</h3>
+<div class="mn">
+<div class="ml">Memory Trick — "P C S" → "Premises Conclude to a Stand"</div>
+<div class="mt">Premises (reasons) · Conclusion (claim) · Structure (logical form)</div>
+<div class="mx">Every argument has: <b>Premises</b> (statements offered as reasons — assumed true for the sake of argument) + <b>Conclusion</b> (the claim the premises are supposed to support) + <b>Structure</b> (the logical form connecting them). Indicator words: "because, since, for" → premise. "therefore, thus, hence, so" → conclusion.</div>
+</div>
+
+<h3 class="sub">Evaluating Arguments — Two Questions</h3>
+<div class="mn">
+<div class="ml">Memory Trick — "V S" → "Valid + Sound = Very Strong"</div>
+<div class="mt">Validity = structural correctness · Soundness = validity + true premises</div>
+<div class="mx"><b>Validity</b> is about FORM: if the premises were true, WOULD the conclusion HAVE to be true? (Not: "Are the premises actually true?")<br><b>Soundness</b> = Valid + All premises actually true.<br><br>An argument can be <b>valid but unsound</b> (perfect logic, false premises). An argument can be <b>invalid</b> (bad logic — even if conclusion happens to be true). Only <b>sound</b> arguments give you genuine knowledge. <b>Truth of conclusion ≠ quality of argument!</b></div>
+</div>
+
+<h3 class="sub">Necessary vs Sufficient Conditions</h3>
+<div class="mn">
+<div class="ml">Memory Trick — "N S" → "Needed vs Satisfying"</div>
+<div class="mt">Necessary = without it, impossible · Sufficient = with it, guaranteed</div>
+<div class="mx"><b>Necessary condition:</b> X is necessary for Y = without X, Y cannot happen. "Being 18+ is necessary to vote" — you CAN be 18+ and not vote, but you CAN'T vote without being 18+.<br><b>Sufficient condition:</b> X is sufficient for Y = if X happens, Y is guaranteed. "Being decapitated is sufficient for death" — if decapitated, death is certain (but other things can also cause death).<br><br>Something can be necessary without sufficient, sufficient without necessary, or BOTH. "Being a bachelor is both necessary and sufficient for being an unmarried man."</div>
+</div>
+
+<h3 class="sub">Argument Types</h3>
+<div class="fg">
+<div class="fc" onclick="this.classList.toggle('flipped')"><div class="fi"><div class="ff"><div class="fic" style="color:var(--accent)"><i class="fas fa-link"></i></div><h4>Deductive</h4><p>Conclusion necessarily follows</p></div><div class="fb"><b>Premises guarantee the conclusion.</b> If premises true + form valid → conclusion MUST be true. Goes from general to specific. "All men are mortal. Socrates is a man. ∴ Socrates is mortal." Either valid or invalid — no degrees.</div></div></div>
+<div class="fc" onclick="this.classList.toggle('flipped')"><div class="fi"><div class="ff"><div class="fic" style="color:var(--accent3)"><i class="fas fa-chart-bar"></i></div><h4>Inductive</h4><p>Conclusion probably follows</p></div><div class="fb"><b>Premises make conclusion probable.</b> Goes from specific to general. "Every swan I've seen is white. ∴ All swans are probably white." Comes in degrees of strength (strong/weak induction). Can never reach 100% certainty — black swan problem!</div></div></div>
+<div class="fc" onclick="this.classList.toggle('flipped')"><div class="fi"><div class="ff"><div class="fic" style="color:var(--accent4)"><i class="fas fa-arrows-turn-to-dots"></i></div><h4>Abductive</h4><p>Inference to best explanation</p></div><div class="fb"><b>Among competing explanations, choose the best one.</b> "The ground is wet. Best explanation: it rained." Not certain (sprinklers possible) but most reasonable. Used constantly in science, medicine, detective work. Peirce's contribution.</div></div></div>
+</div>
+</section>
+
+<!-- QUIZ -->
+<section class="sec" id="sq">
+<div class="sl"><i class="fas fa-brain"></i> Test Yourself</div>
+<h2 class="st">Complete Recall Quiz — Weeks 3-4</h2>
+<p class="sd">15 questions. Keyboard: A/B/C/D or 1/2/3/4. Enter for next.</p>
+<div class="qc" id="qC">
+<div class="qh"><h4 id="qN">Question 1 of 15</h4><div class="qs" id="qS">Score: 0/0</div></div>
+<div class="qq" id="qQ"></div>
+<div class="qo" id="qO"></div>
+<div class="qe" id="qE"></div>
+<button class="qn" id="qB" onclick="nQ()">Next Question</button>
+</div>
+</section>
+
+<footer style="padding:28px 44px;border-top:1px solid var(--border);text-align:center">
+<p style="font-size:10px;color:var(--muted)">Philosophy & Critical Thinking — Weeks 3-4 Interactive Notes | Based on lectures by Prof. Gyan Prakash, IIT (ISM) Dhanbad</p>
+<p style="font-size:9px;color:var(--border);margin-top:5px">25+ mnemonics, 35+ flip cards, visual diagrams, interactive elements. Built to make philosophy stick.</p>
+</footer>
+
+</main>
+
+<button class="scr" id="scr" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Top"><i class="fas fa-chevron-up"></i></button>
+<div class="tst" id="tst"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
